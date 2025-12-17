@@ -1,0 +1,44 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+#controls {
+  padding: 10px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+#map {
+  height: calc(100% - 60px); /* Hauteur moins la barre de contrôle */
+  width: 100%;
+  z-index: 1;
+}
+
+/* Style de la légende */
+#legend {
+  position: absolute;
+  bottom: 30px;
+  right: 10px;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  z-index: 1000; /* Au-dessus de la carte */
+  width: 200px;
+}
+
+.gradient-bar {
+  height: 10px;
+  background: linear-gradient(to right, #00ff00, #ffff00, #ff0000); /* Vert -> Jaune -> Rouge */
+  margin-bottom: 5px;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}

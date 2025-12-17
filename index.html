@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carte Fréquentation Parking</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body>
+    <div id="controls">
+      <label for="startDate">Calculer la fréquentation depuis le :</label>
+      <input type="date" id="startDate" value="2025-11-20">
+      <button id="updateBtn">Mettre à jour</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="legend">
+      <div class="gradient-bar"></div>
+      <div class="labels">
+        <span>0% (Peu fréquenté)</span>
+        <span>100% (Saturé)</span>
+      </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
