@@ -29,7 +29,7 @@ Pour lancer le projet sur votre machine locale :
 
 1.  **Cloner le dépôt :**
     ```bash
-    git clone [https://github.com/votre-nom-utilisateur/nom-du-repo.git](https://github.com/votre-nom-utilisateur/nom-du-repo.git)
+    git clone [https://github.com/votre-nom-utilisateur/nom-du-repo.git](https://github.com/victorGhiglione/P4M_livre_blanc_2025.git)
     cd nom-du-repo
     ```
 
@@ -38,12 +38,14 @@ Pour lancer le projet sur votre machine locale :
     npm install
     ```
 
-3.  **Lancer le serveur de développement :**
+3. **Mettre le ficher dataP4M.json dans le dossier public**
+
+4.  **Lancer le serveur de développement :**
     ```bash
     npm run dev
     ```
 
-4.  **Ouvrir l'application :**
+5.  **Ouvrir l'application :**
     Cliquez sur le lien affiché dans le terminal (généralement `http://localhost:5173`).
 
 ## 📦 Build (Production)
