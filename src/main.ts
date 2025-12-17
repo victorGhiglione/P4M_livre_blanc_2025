@@ -66,15 +66,13 @@ async function loadAndDisplayData(): Promise<void> {
 function displayMarkers(parkingData: ParkingSpot[], sinceDate: Date): void {
   markersLayer.clearLayers();
 
-  const minOccupancyRate = parkingData.reduce((minRate, spot) => {
-    const rate = calculateOccupancyRate(spot.usage_history, sinceDate);
-    return Math.min(minRate, rate);
-  }, Infinity);
-
-  const maxOccupancyRate = parkingData.reduce((maxRate, spot) => {
-    const rate = calculateOccupancyRate(spot.usage_history, sinceDate);
-    return Math.max(maxRate, rate);
-  }, -Infinity);
+  const [minOccupancyRate, maxOccupancyRate] = parkingData.reduce(
+    (acc, spot) => {
+      const rate = calculateOccupancyRate(spot.usage_history, sinceDate);
+      return [Math.min(acc[0], rate), Math.max(acc[1], rate)];
+    },
+    [Infinity, -Infinity]
+  );
 
   parkingData.forEach((spot) => {
     // 1. Calcul
@@ -142,6 +140,7 @@ function calculateOccupancyRate(
     const effectiveEnd = Math.min(entryEnd, analysisEnd.getTime());
 
     if (effectiveEnd > effectiveStart) {
+      // pas le cas si hors période. (du au max/min sur effectiveStart/End)
       totalOccupiedTime += effectiveEnd - effectiveStart;
     }
   });

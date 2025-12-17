@@ -29,7 +29,7 @@ Pour lancer le projet sur votre machine locale :
 
 1.  **Cloner le dépôt :**
     ```bash
-    git clone [https://github.com/votre-nom-utilisateur/nom-du-repo.git](https://github.com/victorGhiglione/P4M_livre_blanc_2025.git)
+    git clone https://github.com/votre-nom-utilisateur/nom-du-repo.git
     cd nom-du-repo
     ```
 
